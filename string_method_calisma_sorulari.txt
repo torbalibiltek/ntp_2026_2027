@@ -1,0 +1,179 @@
+====================================================================
+C# STRING METOTLARI - ÖRNEK SORULAR VE ÇÖZÜMLER
+====================================================================
+
+1. Contains(text)
+--------------------------------------------------------------------
+Soru 1: Kullanıcıdan bir cümle girmesini isteyin. Girilen cümlenin içinde "C#" kelimesinin geçip geçmediğini kontrol ederek ekrana "Metin C# içeriyor." veya "Metin C# içermiyor." yazdıran programı yazınız.
+
+Çözüm 1:
+Console.Write("Bir cümle giriniz: ");
+string cumle = Console.ReadLine();
+
+if (cumle.Contains("C#"))
+{
+    Console.WriteLine("Metin C# içeriyor.");
+}
+else
+{
+    Console.WriteLine("Metin C# içermiyor.");
+}
+
+Soru 2 (Sıra Sende): Kullanıcıdan bir e-posta adresi girmesini isteyin. Girilen metnin içinde "@" karakterinin bulunup bulunmadığını kontrol ederek kullanıcıya geçerli veya geçersiz olduğuna dair bilgi veren kodu yazınız.
+
+
+2. StartsWith(text)
+--------------------------------------------------------------------
+Soru 1: Kullanıcıdan bir web sitesi adresi (URL) isteyin. Adresin "https://" ile başlayıp başlamadığını kontrol ederek güvenli bir bağlantı olup olmadığını ekrana yazdırınız.
+
+Çözüm 1:
+Console.Write("Web sitesi adresini giriniz: ");
+string url = Console.ReadLine();
+
+if (url.StartsWith("https://"))
+{
+    Console.WriteLine("Güvenli bağlantı (HTTPS).");
+}
+else
+{
+    Console.WriteLine("Güvenli olmayan veya eksik bağlantı.");
+}
+
+Soru 2 (Sıra Sende): Bir telefon numarası girişi isteyin. Numaranın "05" ile başlayıp başlamadığını kontrol ederek geçerli bir Türkiye cep telefonu formatında olup olmadığını ekrana yazdıran programı yazınız.
+
+
+3. EndsWith(text)
+--------------------------------------------------------------------
+Soru 1: Kullanıcıdan bir dosya adı (uzantısıyla birlikte) girmesini isteyin. Dosyanın ".pdf" uzantısı ile bitip bitmediğini kontrol ederek ekrana sonucu yazdırınız.
+
+Çözüm 1:
+Console.Write("Dosya adını uzantısıyla giriniz: ");
+string dosyaAdi = Console.ReadLine();
+
+if (dosyaAdi.EndsWith(".pdf"))
+{
+    Console.WriteLine("Bu bir PDF dosyasıdır.");
+}
+else
+{
+    Console.WriteLine("Bu bir PDF dosyası değildir.");
+}
+
+Soru 2 (Sıra Sende): Kullanıcıdan bir e-posta adresi isteyin. Adresin ".edu.tr" ile bitip bitmediğini kontrol ederek akademik bir mail adresi olup olmadığını ekrana yazdıran kodu yazınız.
+
+
+4. IndexOf(text)
+--------------------------------------------------------------------
+Soru 1: "Yazılım dünyasına hoş geldiniz" metninde "dünyasına" kelimesinin kaçıncı indeksten (karakter sırasından) başladığını bulup ekrana yazdırınız.
+
+Çözüm 1:
+string metin = "Yazılım dünyasına hoş geldiniz";
+int indeks = metin.IndexOf("dünyasına");
+
+Console.WriteLine("'dünyasına' kelimesinin başladığı indeks: " + indeks);
+
+Soru 2 (Sıra Sende): Kullanıcıdan bir metin ve bu metin içinde aramak istediği bir harfi girmesini isteyin. Harfin metin içinde ilk geçtiği indeks numarasını (eğer yoksa -1 değerini) ekrana yazdıran programı yazınız.
+
+
+5. Replace(oldText, newText)
+--------------------------------------------------------------------
+Soru 1: "Bugün hava çok kötü." cümlesindeki "kötü" kelimesini "güzel" kelimesi ile değiştirerek yeni cümleyi ekrana yazdırınız.
+
+Çözüm 1:
+string cumle = "Bugün hava çok kötü.";
+string yeniCumle = cumle.Replace("kötü", "güzel");
+
+Console.WriteLine(yeniCumle);
+
+Soru 2 (Sıra Sende): Kullanıcıdan bir metin girmesini isteyin. Girilen metindeki tüm boşluk (" ") karakterlerini alt tire ("_") karakteri ile değiştirerek sonucu ekrana yazdıran kodu yazınız.
+
+
+6. Substring(start)
+--------------------------------------------------------------------
+Soru 1: "TR1234567890" şeklindeki bir IBAN numarasının başındaki "TR" ülke kodunu atlayarak, 2. indeksten itibaren geri kalan tüm rakamları ekrana yazdırınız.
+
+Çözüm 1:
+string iban = "TR1234567890";
+string hesapNo = iban.Substring(2);
+
+Console.WriteLine("Hesap Numarası: " + hesapNo);
+
+Soru 2 (Sıra Sende): Kullanıcıdan adını ve soyadını aralarında bir boşluk olacak şekilde tek seferde girmesini isteyin. IndexOf() ve Substring(start) metotlarını birlikte kullanarak sadece soyadını ekrana yazdıran programı yazınız.
+
+
+7. Substring(start, length)
+--------------------------------------------------------------------
+Soru 1: "15.08.2026" formatında verilen bir tarih bilgisinin içinden sadece ay bilgisini ("08") çekerek ekrana yazdırınız.
+
+Çözüm 1:
+string tarih = "15.08.2026";
+string ay = tarih.Substring(3, 2);
+
+Console.WriteLine("Ay bilgisi: " + ay);
+
+Soru 2 (Sıra Sende): Kullanıcıdan 11 haneli T.C. Kimlik Numarasını girmesini isteyin. Güvenlik amacıyla kimlik numarasının sadece ilk 3 hanesini ekrana yazdıran programı yazınız.
+
+
+8. ToUpper()
+--------------------------------------------------------------------
+Soru 1: Kullanıcıdan yaşadığı şehrin adını girmesini isteyin ve girilen şehir adının tüm harflerini BÜYÜK harfe çevirerek ekrana yazdırınız.
+
+Çözüm 1:
+Console.Write("Şehir adını giriniz: ");
+string sehir = Console.ReadLine();
+
+Console.WriteLine(sehir.ToUpper());
+
+Soru 2 (Sıra Sende): Kullanıcıdan bir parola belirlemesini isteyin. Kullanıcının girdiği parolayı tamamen büyük harflere dönüştürüp yeni bir değişkene atayın ve ekrana yazdırın.
+
+
+9. ToLower()
+--------------------------------------------------------------------
+Soru 1: Kullanıcıdan bir kullanıcı adı (username) girmesini isteyin. Standartlara uyması için tüm harfleri küçük harfe çevirerek ekrana yazdırınız.
+
+Çözüm 1:
+Console.Write("Kullanıcı adınızı giriniz: ");
+string kullaniciAdi = Console.ReadLine();
+
+Console.WriteLine("Sisteme kaydedilen kullanıcı adı: " + kullaniciAdi.ToLower());
+
+Soru 2 (Sıra Sende): Kullanıcıdan "EVET" veya "HAYIR" şeklinde bir onay cevabı isteyin. Kullanıcı büyük ya da küçük harf karışık yazsa bile (örn: "Evet", "eVeT") bunu ToLower() ile küçülterek "evet" kelimesine eşit olup olmadığını kontrol eden programı yazınız.
+
+
+10. Trim()
+--------------------------------------------------------------------
+Soru 1: Başında ve sonunda gereksiz boşluklar bulunan "   Merhaba Dünya   " metninin her iki tarafındaki boşlukları temizleyerek ekrana yazdırınız.
+
+Çözüm 1:
+string metin = "   Merhaba Dünya   ";
+string temizMetin = metin.Trim();
+
+Console.WriteLine("Temizlenmiş metin: '" + temizMetin + "'");
+
+Soru 2 (Sıra Sende): Kullanıcıdan adınızı girmesini isteyin. Kullanıcının yanlışlıkla başta veya sonda bıraktığı boşlukları temizledikten sonra metnin kaç karakterden oluştuğunu (.Length özelliği ile) ekrana yazdıran kodu yazınız.
+
+
+11. TrimStart()
+--------------------------------------------------------------------
+Soru 1: "    C# Programlama    " metninin sadece sol tarafındaki (başındaki) boşlukları temizleyip, sağ tarafındaki boşluklara dokunmadan sonucu ekrana yazdırınız.
+
+Çözüm 1:
+string metin = "    C# Programlama    ";
+string sonuc = metin.TrimStart();
+
+Console.WriteLine("Sonuç: '" + sonuc + "'");
+
+Soru 2 (Sıra Sende): "###Önemli Duyuru###" metninin sadece başındaki '#' karakterlerini temizleyerek ekrana "Önemli Duyuru###" çıktısını veren kodu yazınız. (İpucu: TrimStart('#') şeklinde parametre verebilirsiniz).
+
+
+12. TrimEnd()
+--------------------------------------------------------------------
+Soru 1: "    C# Programlama    " metninin sadece sağ tarafındaki (sonundaki) boşlukları temizleyip, sol tarafındaki boşluklara dokunmadan sonucu ekrana yazdırınız.
+
+Çözüm 1:
+string metin = "    C# Programlama    ";
+string sonuc = metin.TrimEnd();
+
+Console.WriteLine("Sonuç: '" + sonuc + "'");
+
+Soru 2 (Sıra Sende): "Fiyat: 150 TL..." şeklindeki bir metnin sadece sonundaki nokta ('.') karakterlerini temizleyerek ekrana "Fiyat: 150 TL" yazdıran kodu yazınız. (İpucu: TrimEnd('.') kullanabilirsiniz).

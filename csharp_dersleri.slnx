@@ -1,0 +1,28 @@
+<Solution>
+  <Project Path="ders01_degiskenler/ders01_degiskenler.csproj" />
+  <Project Path="ders02_aritmetikIslemler/ders02_aritmetikIslemler.csproj" Id="48353006-9cee-439f-b7f3-b19181f994eb" />
+  <Project Path="ders03_switchcase/ders03_switchcase.csproj" Id="493abf9a-26f3-497d-a81f-d216a1d547a8" />
+  <Project Path="ders04_orneksorular/ders04_orneksorular.csproj" Id="5743fcbc-70c5-4d26-9e13-9ea92938d604" />
+  <Project Path="ders05_diziler/ders05_diziler.csproj" Id="3bebc4a8-1dad-47f9-915a-e3a72a63e946" />
+  <Project Path="ders06_diziler2/ders06_diziler2.csproj" Id="6f8aefee-2d97-4f10-ab33-56a450e11087" />
+  <Project Path="ders07_ornekler/ders07_ornekler.csproj" Id="3fce00a3-a0f4-4f52-a67e-8ac23193f6b4" />
+  <Project Path="ders08_hata_yonetimi/ders08_hata_yonetimi.csproj" Id="ef7a428f-6548-4f3c-a236-c5730ce074d1" />
+  <Project Path="ders09_tekrar/ders09_tekrar.csproj" Id="ad85b47b-4083-4141-a72f-b4fd3a072069" />
+  <Project Path="ders10_metod_proje/ders10_metod_proje.csproj" Id="14b949c6-22e0-48e8-96e1-3d0c82fb6863" />
+  <Project Path="ders11_metod_tekrar/ders11_metod_tekrar.csproj" Id="8b5a047a-07a6-449d-8745-22823be47a79" />
+  <Project Path="ders12_metotlar_devam/ders12_metotlar_devam.csproj" Id="bb7ef247-4ba7-405a-8091-65eea5edeb75" />
+  <Project Path="ders13_hazir_metodlar/ders13_hazir_metodlar.csproj" Id="70a3749c-e902-4d6e-ad8f-7dad532bc36f" />
+  <Project Path="ders14_siniflar1/ders14_siniflar1.csproj" Id="aee35d55-bdab-488d-95dc-7ce6edc38021" />
+  <Project Path="ders15_siniflar2/ders15_siniflar2.csproj" Id="a96b4320-2062-4c7e-bfe8-5218ee7be0dd" />
+  <Project Path="ders15_siniflar4/ders15_siniflar4.csproj" Id="1d566ba5-b435-4fe7-9372-0d3d9e23d4f3" />
+  <Project Path="ders15_siniflar5/ders15_siniflar5.csproj" Id="a6f68f39-be27-41f6-8f28-43817a0b5fa9" />
+  <Project Path="ders15_sinniflar3/ders15_sinniflar3.csproj" Id="32678a15-cb29-4779-82ea-d032cd9364f9" />
+  <Project Path="ders_03_tip_donusumleri/ders_03_tip_donusumleri.csproj" Id="ef577970-0a57-4c6c-8321-a363917c2464" />
+  <Project Path="ders_04_for_dongusu/ders_04_for_dongusu.csproj" Id="490bc9c4-a872-4913-8ead-07cecd1bf209" />
+  <Project Path="methodlar/methodlar.csproj" Id="633ca1a8-7d8c-445b-bd23-098744b02f17" />
+  <Project Path="ornek_kargo_hesabi/ornek_kargo_hesabi.csproj" Id="59bc818d-2672-4136-a1f2-71fb5530527e" />
+  <Project Path="ornek_pozitif_negatif/ornek_pozitif_negatif.csproj" Id="e759322d-1aed-4f4c-9f35-386bc97638b9" />
+  <Project Path="ornek_yaslilik/ornek_yaslilik.csproj" Id="b1e36fd4-234e-4fb4-a7da-91fcefb5900c" />
+  <Project Path="snv1_1_cevaplar/snv1_1_cevaplar.csproj" Id="ab335361-2a89-44ce-a5f0-582303be201c" />
+  <Project Path="WhileDongusu/WhileDongusu.csproj" Id="7218d713-e219-4ba7-bfb0-00c053eb8567" />
+</Solution>

@@ -1,0 +1,14 @@
+1. Soru: Yaş Hesaplama Uygulaması
+Kullanıcıdan doğum yılını, ayını ve gününü alıp bugünkü tarih (DateTime.Now veya DateTime.Today) ile karşılaştırarak öğrencinin net yaşını hesaplayan ve ekrana yazdıran bir C# konsol uygulaması yazınız. (İpucu: Doğum gününün bu yıl henüz gelip gelmediğini ay ve gün değerlerine göre if ile kontrol ettirebilirsiniz.)
+
+2. Soru: Etkinliğe Kalan Süre Uygulaması
+Kullanıcıdan okul gezisi, turnuva veya sınav gibi bir etkinliğin tarihini (ve isteğe bağlı saatini) alıp bir DateTime nesnesine aktaran, bugünün tarihiyle arasındaki farkı hesaplayıp etkinliğe kaç gün (veya saat/dakika) kaldığını ekrana yazdıran bir C# konsol uygulaması yazınız. Etkinlik tarihi geçmişse "Etkinlik tarihi geçti." uyarısı verdiriniz.
+
+3. Soru: Hafta İçi / Hafta Sonu Kontrol Uygulaması
+Kullanıcıdan girilen tarihin haftanın hangi gününe denk geldiğini bulan ve bu günün Hafta İçi mi yoksa Hafta Sonu (DayOfWeek.Saturday, DayOfWeek.Sunday) mu olduğunu if-else veya switch yapısı kullanarak ekrana yazdıran bir C# konsol uygulaması yazınız.
+
+4. Soru: Yılın Kaçıncı Günü ve Kaç Saat Kaldı? (Kullanılacak özellikler: DayOfYear, TimeOfDay)
+Kullanıcıdan bir tarih ve saat bilgisi alıp girdiği tarihin yılın kaçıncı günü olduğunu (DayOfYear) ve o anki zaman diliminin gün başlangıcından itibaren ne kadar süreye karşılık geldiğini (TimeOfDay) ekrana düzenli bir biçimde yazdıran bir C# konsol uygulaması yazınız.
+
+5. Soru: Tarih Bileşenlerini Ayırma ve Artık Yıl Analizi (Kullanılacak özellikler: Year, Month, Day)
+Kullanıcıdan alınan bir DateTime değerinin Yıl, Ay ve Gün parçalarını ayrı ayrı okuyup ekrana yazdıran; ayrıca DateTime.IsLeapYear(tarih.Year) yardımıyla girilen yılın artık yıl olup olmadığını kontrol eden bir C# konsol uygulaması yazınız.
